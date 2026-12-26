@@ -1,0 +1,600 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>شغل شبرا — شغل قريب من بيتك</title>
+<meta name="description" content="وظائف محلات وصيدليات ومطاعم وسناتر في شبرا، بالمرتب واضح من الأول، والتقديم واتساب من غير CV ولا تسجيل.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f6f4; --surface:#ffffff; --surface2:#edf3f0; --ink:#12262e; --muted:#5b6d72;
+  --line:#dce5e0; --teal:#0b7563; --teal-dark:#084f43; --teal-soft:#e2f1ec;
+  --amber:#f0a92e; --amber-soft:#fdf0d7; --red:#c0392b; --red-soft:#fdecea;
+  --wa:#1faa55; --shadow:0 10px 30px rgba(10,45,40,.10); --radius:18px;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0d1719;--surface:#152225;--surface2:#1b2c2f;--ink:#edf4f1;--muted:#a7bab5;--line:#2a3d40;--teal:#2bb79b;--teal-dark:#7fd8c3;--teal-soft:#17352f;--amber:#f2b84b;--amber-soft:#3a2e14;--red:#ff8a7a;--red-soft:#3d1f1b;--shadow:0 10px 30px rgba(0,0,0,.35)}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Tajawal",system-ui,sans-serif;line-height:1.65;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+h1,h2,h3,.font-head{font-family:"Cairo",sans-serif;line-height:1.3}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+button,select,input,summary{min-height:44px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 18px}
+section{padding:52px 0}
+.sec-title{font-size:clamp(26px,4.5vw,38px);font-weight:900;margin:0 0 8px}
+.sec-sub{color:var(--muted);margin:0 0 26px;max-width:680px;font-size:17px}
+
+/* Header */
+header{position:sticky;top:0;z-index:60;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;gap:18px;padding:10px 0}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Cairo";font-weight:900;font-size:23px}
+.logo-mark{width:42px;height:42px;border-radius:12px;background:var(--teal);color:#fff;display:grid;place-items:center;flex:none}
+.logo small{display:block;font-family:"Tajawal";font-weight:500;font-size:11.5px;color:var(--muted);line-height:1.2}
+nav.main{display:flex;gap:4px;margin-inline-start:auto}
+nav.main a{text-decoration:none;font-weight:700;padding:10px 13px;border-radius:10px;color:var(--muted)}
+nav.main a:hover{background:var(--surface2);color:var(--ink)}
+.header-cta{margin-inline-start:8px;background:var(--amber);color:#231600;font-weight:800;text-decoration:none;padding:11px 18px;border-radius:12px;white-space:nowrap}
+.burger{display:none;margin-inline-start:auto;width:46px;height:46px;border:1px solid var(--line);background:var(--surface);border-radius:12px;cursor:pointer;place-items:center}
+.drawer{display:none;border-top:1px solid var(--line);padding:10px 0 16px}
+.drawer.open{display:block}
+.drawer a{display:block;padding:13px 10px;text-decoration:none;font-weight:700;border-radius:10px}
+.drawer a:hover{background:var(--surface2)}
+@media(max-width:880px){nav.main,.header-cta{display:none}.burger{display:grid}}
+
+/* Hero */
+.hero{background:linear-gradient(150deg,var(--teal-dark),var(--teal) 60%,#0d8a6e);color:#fff;padding:56px 0 64px;position:relative;overflow:hidden}
+@media(prefers-color-scheme:dark){.hero{background:linear-gradient(150deg,#06231d,#0a4a3c 60%,#0b5c48)}}
+.hero::after{content:"";position:absolute;inset-inline-end:-90px;top:-90px;width:320px;height:320px;border-radius:50%;border:46px solid rgba(255,255,255,.08)}
+.hero h1{font-size:clamp(34px,6.5vw,58px);font-weight:900;margin:0 0 14px;max-width:720px;position:relative;z-index:1}
+.hero h1 .hl{color:var(--amber)}
+.hero p.lead{font-size:clamp(17px,2.6vw,21px);margin:0 0 28px;max-width:640px;color:#e6f3ef;position:relative;z-index:1}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;position:relative;z-index:1}
+.btn{display:inline-flex;align-items:center;gap:9px;border:none;cursor:pointer;text-decoration:none;font-weight:800;padding:14px 24px;border-radius:14px;font-size:16.5px;min-height:52px;justify-content:center}
+.btn-amber{background:var(--amber);color:#231600}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1.5px solid rgba(255,255,255,.45)}
+.btn-teal{background:var(--teal);color:#fff}
+.btn-wa{background:var(--wa);color:#fff;width:100%}
+.btn:active{transform:translateY(1px)}
+.hero-points{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px;position:relative;z-index:1}
+.hero-points span{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.25);padding:8px 15px;border-radius:999px;font-weight:700;font-size:14.5px}
+
+/* Rules */
+.rules{background:var(--surface);border:2px solid var(--amber);border-radius:var(--radius);padding:24px;margin-top:-34px;position:relative;z-index:2;box-shadow:var(--shadow)}
+.rules h2{margin:0 0 4px;font-size:22px;font-weight:900;display:flex;align-items:center;gap:10px}
+.rules .rsub{color:var(--muted);margin:0 0 18px}
+.rules-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.rule{background:var(--amber-soft);border-radius:14px;padding:16px}
+.rule.danger{background:var(--red-soft)}
+.rule b{display:block;font-family:"Cairo";font-size:17px;margin-bottom:4px}
+.rule p{margin:0;color:var(--muted);font-size:15px}
+.rule.danger b{color:var(--red)}
+@media(max-width:820px){.rules-grid{grid-template-columns:1fr}}
+
+/* Filters */
+.filters{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+.search-row{display:flex;gap:10px;flex-wrap:wrap}
+.search-box{flex:1 1 260px;position:relative}
+.search-box input{width:100%;padding:13px 44px 13px 14px;border:1.5px solid var(--line);border-radius:13px;background:var(--bg);font-size:16px}
+.search-box svg{position:absolute;inset-inline-start:14px;top:50%;transform:translateY(-50%);color:var(--muted)}
+select{padding:12px 14px;border:1.5px solid var(--line);border-radius:13px;background:var(--bg);font-weight:700;cursor:pointer}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.chip{border:1.5px solid var(--line);background:var(--surface);border-radius:999px;padding:9px 17px;font-weight:800;cursor:pointer;min-height:42px}
+.chip.on{background:var(--teal);border-color:var(--teal);color:#fff}
+.filter-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+.filter-row label{font-weight:800;color:var(--muted);font-size:14.5px}
+.results-line{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:22px 0 14px}
+.results-line b{font-family:"Cairo";font-size:18px}
+.demo-note{background:var(--amber-soft);border:1.5px dashed var(--amber);border-radius:13px;padding:12px 16px;font-weight:700;margin-bottom:18px}
+.demo-note b{color:#9a6400}
+@media(prefers-color-scheme:dark){.demo-note b{color:var(--amber)}}
+
+/* Job cards */
+.jobs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:980px){.jobs{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.jobs{grid-template-columns:1fr}}
+.job{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:flex;flex-direction:column;gap:10px}
+.job-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.job h3{margin:0;font-size:20px;font-weight:800}
+.workplace{color:var(--muted);font-size:14.5px;font-weight:700}
+.demo-tag{background:var(--amber-soft);color:#9a6400;font-size:12px;font-weight:800;padding:4px 10px;border-radius:999px;white-space:nowrap}
+@media(prefers-color-scheme:dark){.demo-tag{color:var(--amber)}}
+.salary{background:var(--teal-soft);border-radius:13px;padding:11px 15px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.salary .lbl{font-size:13px;font-weight:800;color:var(--teal-dark)}
+.salary .val{font-family:"Cairo";font-weight:900;font-size:19px;color:var(--teal-dark);text-align:end}
+.meta{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px;font-size:14.5px}
+.meta div{display:flex;gap:7px;align-items:flex-start;color:var(--muted)}
+.meta svg{flex:none;margin-top:4px;color:var(--teal)}
+.meta b{color:var(--ink)}
+.req{margin:0;color:var(--muted);font-size:15px;border-top:1px dashed var(--line);padding-top:10px}
+.req b{color:var(--ink)}
+.job .btn-wa{margin-top:auto}
+.empty{grid-column:1/-1;text-align:center;background:var(--surface);border:1.5px dashed var(--line);border-radius:var(--radius);padding:44px 20px}
+.empty h3{margin:0 0 6px;font-size:21px}
+.empty p{color:var(--muted);margin:0 0 18px}
+
+/* Forms */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+@media(max-width:880px){.two-col{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
+.card h3{margin:0 0 6px;font-size:24px;font-weight:900}
+.card .sub{color:var(--muted);margin:0 0 20px}
+.field{margin-bottom:14px}
+.field label{display:block;font-weight:800;margin-bottom:6px;font-size:15px}
+.field label .req-star{color:var(--red)}
+.field input,.field select,.field textarea{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);font-size:16px}
+.field textarea{min-height:84px;resize:vertical}
+.field .hint{font-size:13.5px;color:var(--muted);margin-top:4px}
+.form-err{display:none;background:var(--red-soft);color:var(--red);font-weight:800;border-radius:12px;padding:12px 15px;margin-bottom:14px}
+.form-err.show{display:block}
+.free-badge{display:inline-block;background:var(--teal-soft);color:var(--teal-dark);font-weight:900;padding:5px 14px;border-radius:999px;font-size:14px;margin-bottom:12px}
+
+/* Pricing */
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:22px}
+@media(max-width:820px){.price-grid{grid-template-columns:1fr}}
+.price{background:var(--surface);border:1.5px solid var(--line);border-radius:var(--radius);padding:24px;text-align:center}
+.price.featured{border-color:var(--teal);box-shadow:var(--shadow)}
+.price .pname{font-weight:900;font-family:"Cairo";font-size:18px}
+.price .pval{font-family:"Cairo";font-size:40px;font-weight:900;color:var(--teal);line-height:1.2}
+.price .pval small{font-size:16px;color:var(--muted);font-weight:700}
+.price ul{list-style:none;margin:14px 0 0;padding:0;color:var(--muted);display:grid;gap:8px;font-size:15px}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:820px){.steps{grid-template-columns:1fr}}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.step .num{width:44px;height:44px;border-radius:50%;background:var(--teal);color:#fff;font-family:"Cairo";font-weight:900;font-size:20px;display:grid;place-items:center;margin-bottom:14px}
+.step h3{margin:0 0 6px;font-size:19px}
+.step p{margin:0;color:var(--muted)}
+
+/* FAQ */
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;padding:0 20px}
+summary{cursor:pointer;font-weight:800;font-family:"Cairo";font-size:17px;padding:16px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:24px;color:var(--teal);font-weight:900}
+details[open] summary::after{content:"−"}
+details p{margin:0 0 18px;color:var(--muted)}
+
+footer{background:var(--teal-dark);color:#dcefe9;padding:44px 0 calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+@media(prefers-color-scheme:dark){footer{background:#071d18}}
+footer .fgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:26px}
+@media(max-width:820px){footer .fgrid{grid-template-columns:1fr}}
+footer h4{font-family:"Cairo";margin:0 0 12px;color:#fff;font-size:18px}
+footer a{display:block;color:#c4ddd4;text-decoration:none;padding:6px 0;font-weight:600}
+footer p{color:#c4ddd4;margin:0}
+.fbottom{border-top:1px solid rgba(255,255,255,.18);margin-top:30px;padding-top:18px;color:#a9c8bc;font-size:14.5px}
+
+.wa-float{position:fixed;inset-inline-end:16px;bottom:calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:70;background:var(--wa);color:#fff;text-decoration:none;font-weight:900;font-family:"Cairo";display:flex;align-items:center;gap:9px;padding:14px 20px;border-radius:999px;box-shadow:0 12px 28px rgba(20,120,60,.4);min-height:54px}
+.alt-band{background:var(--surface2)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="header-in">
+      <a class="logo" href="#top" aria-label="شغل شبرا">
+        <span class="logo-mark" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="3" y="8" width="18" height="12" rx="2.5"/><path d="M9 8V6a3 3 0 0 1 3-3h0a3 3 0 0 1 3 3v2M3 13h18"/></svg></span>
+        <span>شغل شبرا<small>شغل قريب من بيتك، بالمرتب واضح</small></span>
+      </a>
+      <nav class="main" aria-label="التنقل الرئيسي">
+        <a href="#jobs">الوظائف</a>
+        <a href="#rules">قواعدنا</a>
+        <a href="#seeker">عايز شغل</a>
+        <a href="#employers">لأصحاب الشغل</a>
+        <a href="#faq">أسئلة شائعة</a>
+      </nav>
+      <a class="header-cta" href="#employers">انشر وظيفة</a>
+      <button class="burger" id="burger" aria-label="فتح القائمة" aria-expanded="false">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+    <nav class="drawer" id="drawer" aria-label="قائمة الموبايل">
+      <a href="#jobs">الوظائف المتاحة</a>
+      <a href="#rules">قواعدنا الصارمة</a>
+      <a href="#seeker">عايز شغل — سجّل بياناتك</a>
+      <a href="#employers">لأصحاب الشغل — انشر وظيفة</a>
+      <a href="#how">إزاي بيشتغل؟</a>
+      <a href="#faq">أسئلة شائعة</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <h1>شغل قريب من بيتك في شبرا… <span class="hl">والمرتب مكتوب من الأول</span></h1>
+      <p class="lead">محلات وصيدليات ومطاعم وسناتر بيدوّروا على ناس من نفس المنطقة. شوف الوظيفة ومرتبها وساعاتها، وقدّم واتساب على طول — من غير CV، ومن غير تسجيل، ومن غير ما تدفع مليم.</p>
+      <div class="hero-btns">
+        <a class="btn btn-amber" href="#jobs">شوف الوظائف</a>
+        <a class="btn btn-ghost" href="#employers">عندي محل وعايز موظفين</a>
+      </div>
+      <div class="hero-points">
+        <span>المرتب ظاهر في كل إعلان</span>
+        <span>التقديم واتساب بس</span>
+        <span>للباحثين عن شغل: مجانًا على طول</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="rules" id="rules">
+      <h2><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--amber)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v5c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg> قواعدنا الصارمة — دي مش كلام، دي شروط النشر</h2>
+      <p class="rsub">أي إعلان يخالف قاعدة من دول ما بيتنشرش، ولو اتنشر واكتشفنا المخالفة بيتمسح فورًا.</p>
+      <div class="rules-grid">
+        <div class="rule">
+          <b>مفيش إعلان من غير مرتب</b>
+          <p>«المرتب عند المقابلة» مرفوضة عندنا. كل وظيفة لازم يبقى مكتوب مرتبها أو نطاقه بوضوح قبل ما تقدّم.</p>
+        </div>
+        <div class="rule danger">
+          <b>أوعى تدفع فلوس عشان تشتغل</b>
+          <p>أي حد يقولك «ابعت فلوس عشان نشغّلك» أو «رسوم تسجيل / تدريب» ده نصب، والإعلان بيتمسح وصاحبه بيتحظر. الشغل الحقيقي هو اللي يدفعلك، مش العكس.</p>
+        </div>
+        <div class="rule">
+          <b>الباحث عن شغل مجانًا للأبد</b>
+          <p>التقديم والتسجيل مجانًا دايمًا. اللي بيدفع هو صاحب الشغل مقابل نشر الإعلان، مش اللي بيدوّر على لقمة عيشه.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section id="jobs">
+    <div class="wrap">
+      <h2 class="sec-title">وظائف في شبرا</h2>
+      <p class="sec-sub">فلتر بنوع الشغل والمنطقة والشيفت، وشوف المرتب قبل أي حاجة. عجبتك وظيفة؟ دوس «قدّم واتساب» وكلمهم على طول.</p>
+
+      <div class="demo-note"><b>إعلانات تجريبية للعرض:</b> الوظائف اللي تحت دي أمثلة توضيحية لشكل الإعلان وطريقة العرض أثناء إطلاق الخدمة، ومش وظائف حقيقية عند محلات بعينها. أول ما أصحاب شغل حقيقيين يبعتوا إعلاناتهم هتظهر هنا مكانها، وكل إعلان حقيقي هيبقى بمرتبه ومنطقته وساعاته زي ما شايف بالظبط.</div>
+
+      <div class="filters">
+        <div class="search-row">
+          <div class="search-box">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+            <input type="search" id="q" placeholder="دوّر: بائع، كاشير، دليفري، روض الفرج…" aria-label="بحث في الوظائف">
+          </div>
+          <select id="sort" aria-label="ترتيب الوظائف">
+            <option value="new">الأحدث أولًا</option>
+            <option value="salary">الأعلى مرتبًا</option>
+          </select>
+        </div>
+        <div class="chips" id="typeChips" role="group" aria-label="نوع الشغل"></div>
+        <div class="filter-row">
+          <label for="fArea">المنطقة</label>
+          <select id="fArea"><option value="">كل مناطق شبرا</option></select>
+          <label for="fShift">الشيفت</label>
+          <select id="fShift">
+            <option value="">أي شيفت</option>
+            <option value="صباحي">صباحي</option>
+            <option value="مسائي">مسائي</option>
+          </select>
+          <label for="fGender">مناسب لـ</label>
+          <select id="fGender">
+            <option value="">الكل</option>
+            <option value="women">البنات والسيدات</option>
+            <option value="men">الشباب والرجال</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="results-line">
+        <b id="count"></b>
+        <span style="color:var(--muted);font-size:14.5px">كل المرتبات شهرية ما لم يُذكر غير كده</span>
+      </div>
+      <div class="jobs" id="jobGrid"></div>
+    </div>
+  </section>
+
+  <section class="alt-band" id="seeker">
+    <div class="wrap two-col">
+      <div>
+        <h2 class="sec-title">عايز شغل ومش لاقي وظيفة مناسبة؟</h2>
+        <p class="sec-sub">سيب بياناتك هنا، وهتتبعت واتساب على طول. أول ما تيجي وظيفة تناسب منطقتك ونوع الشغل اللي عايزه، هنبعتلك. مجانًا تمامًا، ومفيش أي رسوم في أي مرحلة.</p>
+        <div class="steps" style="grid-template-columns:1fr;gap:12px">
+          <div class="step" style="display:flex;gap:16px;align-items:flex-start;padding:18px 20px"><span class="num" style="margin:0;flex:none">1</span><div><h3>املأ البيانات</h3><p>اسمك وسنك ومنطقتك ونوع الشغل اللي بتدوّر عليه وخبرتك.</p></div></div>
+          <div class="step" style="display:flex;gap:16px;align-items:flex-start;padding:18px 20px"><span class="num" style="margin:0;flex:none">2</span><div><h3>ابعت واتساب</h3><p>زرار واحد بيجهّز الرسالة ويفتح واتساب، انت بس دوس إرسال.</p></div></div>
+          <div class="step" style="display:flex;gap:16px;align-items:flex-start;padding:18px 20px"><span class="num" style="margin:0;flex:none">3</span><div><h3>نوصّلك بالفرصة</h3><p>لما صاحب شغل يطلب حد زيك في منطقتك، هنبعتلك التفاصيل بالمرتب.</p></div></div>
+        </div>
+      </div>
+      <form class="card" id="seekerForm" novalidate>
+        <span class="free-badge">مجانًا للباحثين عن شغل — على طول</span>
+        <h3>سجّل «عايز شغل»</h3>
+        <p class="sub">بياناتك بتروح واتساب لرقم شغل شبرا، ومش بتتنشر على الموقع.</p>
+        <div class="form-err" id="seekerErr" role="alert"></div>
+        <div class="field"><label for="sName">الاسم <span class="req-star">*</span></label><input id="sName" type="text" placeholder="مثال: أحمد محمود" autocomplete="name"></div>
+        <div class="field"><label for="sAge">السن <span class="req-star">*</span></label><input id="sAge" type="number" min="16" max="70" inputmode="numeric" placeholder="مثال: 24"></div>
+        <div class="field"><label for="sArea">ساكن فين في شبرا؟ <span class="req-star">*</span></label><select id="sArea"></select></div>
+        <div class="field"><label for="sJob">عايز تشتغل إيه؟ <span class="req-star">*</span></label><select id="sJob"></select></div>
+        <div class="field"><label for="sShift">الشيفت المناسب ليك</label>
+          <select id="sShift"><option>أي شيفت</option><option>صباحي</option><option>مسائي</option></select></div>
+        <div class="field"><label for="sExp">خبرتك باختصار</label><textarea id="sExp" placeholder="مثال: اشتغلت بائع ملابس سنتين في شارع شبرا، وبعرف أتعامل مع الكاشير"></textarea>
+          <p class="hint">من غير خبرة؟ اكتب كده عادي، فيه شغل كتير بيبدأ من الصفر.</p></div>
+        <button type="submit" class="btn btn-wa">ابعت بياناتي واتساب</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="employers">
+    <div class="wrap">
+      <h2 class="sec-title">لأصحاب الشغل في شبرا</h2>
+      <p class="sec-sub">محل، صيدلية، مطعم، سنتر دروس، مخزن… محتاج بائع أو كاشير أو دليفري بسرعة ومن نفس المنطقة؟ ابعت تفاصيل الوظيفة واتساب واحنا ننشرها لك بصياغة واضحة بالمرتب والساعات، والناس تقدّم لك على طول.</p>
+
+      <div class="price-grid">
+        <div class="price featured">
+          <div class="pname">أول إعلان</div>
+          <div class="pval">مجانًا</div>
+          <ul><li>جرّب الخدمة من غير ما تدفع</li><li>إعلان كامل بالمرتب والمنطقة والساعات</li><li>تقديم المتقدمين واتساب مباشرة</li></ul>
+        </div>
+        <div class="price">
+          <div class="pname">إعلان واحد</div>
+          <div class="pval">199 <small>جنيه / إعلان</small></div>
+          <ul><li>مناسب لتوظيف مرة واحدة</li><li>نشر وصياغة الإعلان علينا</li><li>يُحذف أو يُجدّد بطلبك</li></ul>
+        </div>
+        <div class="price">
+          <div class="pname">توظيف متكرر</div>
+          <div class="pval">299 <small>جنيه / شهر</small></div>
+          <ul><li>للمحلات اللي بتوظّف على طول</li><li>إعلانات متعددة خلال الشهر</li><li>أولوية في الظهور أعلى القائمة</li></ul>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div>
+          <h3 class="font-head" style="font-size:23px;margin:0 0 10px">شرط النشر الوحيد: المرتب يكون واضح</h3>
+          <p style="color:var(--muted);margin:0 0 14px">بنرفض أي إعلان من غير مرتب أو نطاق مرتب، لأن ده اللي بيخلي الناس تثق وتقدّم بجدية بدل ما تضيّع وقتك ووقتهم في مكالمات على الفاضي. وكمان ممنوع تمامًا طلب أي فلوس من المتقدمين تحت أي مسمى — المخالفة معناها حذف الإعلان وحظر صاحبه.</p>
+          <p style="color:var(--muted);margin:0">انت بتبعت التفاصيل واتساب، واحنا بننشر ونتابع معاك. مفيش حسابات ولا لوحات تحكم ولا تعقيد.</p>
+        </div>
+        <form class="card" id="empForm" novalidate>
+          <h3>انشر وظيفة</h3>
+          <p class="sub">املأ التفاصيل وهتتبعت واتساب جاهزة للنشر. أول إعلان مجانًا.</p>
+          <div class="form-err" id="empErr" role="alert"></div>
+          <div class="field"><label for="eBiz">اسم المحل / النشاط <span class="req-star">*</span></label><input id="eBiz" type="text" placeholder="مثال: سوبر ماركت / صيدلية / مطعم / سنتر دروس"></div>
+          <div class="field"><label for="eJob">الوظيفة المطلوبة <span class="req-star">*</span></label><input id="eJob" type="text" placeholder="مثال: بائع، كاشير، عامل دليفري بموتوسيكل"></div>
+          <div class="field"><label for="eArea">المنطقة في شبرا <span class="req-star">*</span></label><select id="eArea"></select></div>
+          <div class="field"><label for="eSalary">المرتب الشهري <span class="req-star">*</span></label><input id="eSalary" type="text" placeholder="مثال: 7000 جنيه + عمولة، أو من 6000 لـ 7500">
+            <p class="hint">إلزامي — مفيش إعلان بيتنشر من غير مرتب واضح.</p></div>
+          <div class="field"><label for="eShift">ساعات / شيفت الشغل <span class="req-star">*</span></label><input id="eShift" type="text" placeholder="مثال: مسائي من 4 لـ 12، إجازة يوم أسبوعيًا"></div>
+          <div class="field"><label for="eReq">الشروط والخبرة المطلوبة</label><textarea id="eReq" placeholder="مثال: خبرة سنة على الأقل، حسن المظهر، يفضل من سكان المنطقة"></textarea></div>
+          <div class="field"><label for="eStart">بداية الشغل</label>
+            <select id="eStart"><option>فورًا</option><option>خلال أسبوع</option><option>أول الشهر الجاي</option></select></div>
+          <button type="submit" class="btn btn-wa">ابعت الإعلان واتساب للنشر</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-band" id="how">
+    <div class="wrap">
+      <h2 class="sec-title">إزاي «شغل شبرا» بيشتغل؟</h2>
+      <p class="sec-sub">ببساطة: صاحب الشغل يبعت، واحنا ننشر، وانت تقدّم. من غير وسطاء بياخدوا منك فلوس.</p>
+      <div class="steps">
+        <div class="step"><span class="num">1</span><h3>صاحب الشغل يبعت التفاصيل</h3><p>المحل أو الصيدلية أو المطعم يبعت الوظيفة والمرتب والساعات واتساب، واحنا نراجعها وننشرها.</p></div>
+        <div class="step"><span class="num">2</span><h3>انت تشوف وتقارن</h3><p>المرتب والمنطقة والشيفت باينين قبل ما تتحرك من مكانك، فتختار اللي يناسب ظروفك وقريب من بيتك.</p></div>
+        <div class="step"><span class="num">3</span><h3>تقدّم واتساب على طول</h3><p>دوسة واحدة تفتح واتساب برسالة جاهزة. لا CV، لا تسجيل، لا رسوم — والمقابلة والاتفاق بينك وبين صاحب الشغل مباشرة.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap" style="max-width:820px">
+      <h2 class="sec-title">أسئلة شائعة</h2>
+      <p class="sec-sub">اللي بيتسأل كتير، وإجابته على طول.</p>
+      <details><summary>التقديم بفلوس؟</summary><p>لأ، ومش هيبقى بفلوس أبدًا للباحثين عن شغل. لو أي حد طلب منك فلوس عشان يشغّلك — رسوم تسجيل، تدريب، تأمين، أي مسمى — ده نصب. بلّغنا واتساب وهنمسح الإعلان ونحظر صاحبه.</p></details>
+      <details><summary>ليه المرتب مكتوب في كل إعلان؟</summary><p>لأن دي قاعدة النشر عندنا: مفيش إعلان من غير مرتب أو نطاق مرتب واضح. كده بتعرف من الأول الشغل يستاهل ولا لأ، ومفيش مفاجآت بعد المقابلة.</p></details>
+      <details><summary>محتاج CV أو خبرة عشان أقدّم؟</summary><p>لا CV ولا تسجيل. التقديم رسالة واتساب جاهزة بدوسة واحدة. بعض الوظائف بتطلب خبرة وده مكتوب في الإعلان، ووظائف تانية بتقبل من غير خبرة خالص.</p></details>
+      <details><summary>الوظائف المعروضة دلوقتي حقيقية؟</summary><p>المعروض حاليًا إعلانات تجريبية للعرض، موسومة بوضوح على كل بطاقة، عشان تشوف شكل الخدمة. الإعلانات الحقيقية هتظهر أول ما أصحاب الشغل يبعتوها، وكل إعلان حقيقي هيبقى بالمرتب والمنطقة والساعات.</p></details>
+      <details><summary>عندي محل، أنشر إزاي وبكام؟</summary><p>ابعت تفاصيل الوظيفة واتساب من نموذج «انشر وظيفة» أو مباشرة، واحنا ننشرها لك. أول إعلان مجانًا، وبعد كده 199 جنيه للإعلان الواحد أو 299 جنيه شهريًا لو بتوظّف بشكل متكرر.</p></details>
+      <details><summary>الشغل للشباب بس ولا للبنات والسيدات كمان؟</summary><p>للجميع. كل إعلان مكتوب فيه مناسب لمين، وتقدر تفلتر الوظائف المناسبة للبنات والسيدات أو للشباب والرجال من فلاتر البحث.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>شغل شبرا</h4>
+        <p>لوحة شغل محلية لأهالي شبرا: وظائف قريبة من البيت، بالمرتب واضح من الأول، والتقديم واتساب من غير رسوم على الباحثين عن شغل أبدًا.</p>
+      </div>
+      <div>
+        <h4>روابط سريعة</h4>
+        <a href="#jobs">الوظائف</a>
+        <a href="#seeker">عايز شغل</a>
+        <a href="#employers">انشر وظيفة</a>
+        <a href="#rules">قواعدنا الصارمة</a>
+      </div>
+      <div>
+        <h4>تواصل معانا</h4>
+        <a href="https://wa.me/201284868100?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A8%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%B4%D8%BA%D9%84%20%D8%B4%D8%A8%D8%B1%D8%A7" target="_blank" rel="noopener">واتساب: 01284868100</a>
+        <a href="#faq">أسئلة شائعة</a>
+      </div>
+    </div>
+    <div class="fbottom">شغل شبرا — أوعى تدفع فلوس عشان تشتغل. أي طلب فلوس مقابل شغل هو نصب، بلّغنا فورًا.</div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/201284868100?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A8%D8%AF%D9%88%D9%91%D8%B1%20%D8%B9%D9%84%D9%89%20%D8%B4%D8%BA%D9%84%20%D9%81%D9%8A%20%D8%B4%D8%A8%D8%B1%D8%A7" target="_blank" rel="noopener" aria-label="كلمنا واتساب">
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg>
+  كلمنا واتساب
+</a>
+
+<script>
+var WA = "201284868100";
+var AREAS = ["شارع شبرا","دوران شبرا","روض الفرج","الساحل","الترعة البولاقية","المظلات","الخلفاوي","سانت تريزا","مسرة","عبود","شبرا الخيمة"];
+var TYPES = ["بائع","كاشير","دليفري","صيدلية","مطعم","سنتر دروس","مخزن"];
+
+/* Demo listings — clearly labeled in the UI as «إعلانات تجريبية للعرض».
+   No real business names, no fake phone numbers; apply goes to the demo WhatsApp. */
+var JOBS = [
+ {title:"بائع ملابس", type:"بائع", workplace:"محل ملابس", area:"شارع شبرا", salary:"من 6,500 لـ 8,000 جنيه + عمولة", salaryNum:6500, shift:"مسائي", hours:"من 3 العصر لـ 11 بالليل", gender:"any", genderLabel:"مناسب للجميع", req:"خبرة بيع سنة على الأقل، لباقة في التعامل مع الزبائن، يفضل سكان المنطقة.", start:"فورًا"},
+ {title:"كاشير سوبر ماركت", type:"كاشير", workplace:"سوبر ماركت", area:"دوران شبرا", salary:"7,000 جنيه ثابت", salaryNum:7000, shift:"صباحي", hours:"من 8 الصبح لـ 4 العصر", gender:"any", genderLabel:"مناسب للجميع", req:"بيعرف يتعامل مع ماكينة الكاشير ونقطة البيع، أمين ودقيق في الحسابات.", start:"خلال أسبوع"},
+ {title:"عامل دليفري بموتوسيكل", type:"دليفري", workplace:"مطعم وجبات سريعة", area:"روض الفرج", salary:"8,000 جنيه + بدل بنزين + تبس", salaryNum:8000, shift:"مسائي", hours:"من 2 الظهر لـ 12 بالليل", gender:"men", genderLabel:"للشباب والرجال", req:"موتوسيكل خاص ورخصة سارية، حافظ مناطق شبرا وروض الفرج كويس.", start:"فورًا"},
+ {title:"مساعد صيدلي", type:"صيدلية", workplace:"صيدلية", area:"الخلفاوي", salary:"من 7,500 لـ 9,000 جنيه حسب الخبرة", salaryNum:7500, shift:"مسائي", hours:"من 4 العصر لـ 12 بالليل", gender:"any", genderLabel:"مناسب للجميع", req:"خبرة صيدليات سنتين على الأقل، بيعرف أسماء الأدوية وبدائلها، حسن التعامل.", start:"أول الشهر الجاي"},
+ {title:"بائعة مستحضرات تجميل", type:"بائع", workplace:"محل مستحضرات تجميل", area:"سانت تريزا", salary:"6,000 جنيه + عمولة مبيعات", salaryNum:6000, shift:"صباحي", hours:"من 10 الصبح لـ 6 المغرب", gender:"women", genderLabel:"للبنات والسيدات", req:"اهتمام بمجال التجميل والعناية، خبرة بيع ميزة إضافية مش شرط أساسي.", start:"فورًا"},
+ {title:"شيف مساعد (كومي)", type:"مطعم", workplace:"مطعم شرقي", area:"الساحل", salary:"7,500 جنيه + وجبة يوميًا", salaryNum:7500, shift:"مسائي", hours:"من 12 الظهر لـ 10 بالليل", gender:"men", genderLabel:"للشباب والرجال", req:"خبرة مطابخ سنة على الأقل، بيتحمل ضغط الشغل في أوقات الذروة.", start:"خلال أسبوع"},
+ {title:"مشرفة سنتر دروس", type:"سنتر دروس", workplace:"سنتر دروس ابتدائي وإعدادي", area:"مسرة", salary:"5,500 جنيه", salaryNum:5500, shift:"مسائي", hours:"من 2 الظهر لـ 9 بالليل", gender:"women", genderLabel:"للبنات والسيدات", req:"تنظيم مواعيد وحضور الطلاب، تعامل راقي مع أولياء الأمور، إجادة واتساب وجداول بسيطة.", start:"أول الشهر الجاي"},
+ {title:"أمين مخزن", type:"مخزن", workplace:"مخزن مواد غذائية بالجملة", area:"عبود", salary:"8,500 جنيه", salaryNum:8500, shift:"صباحي", hours:"من 7 الصبح لـ 3 العصر", gender:"men", genderLabel:"للشباب والرجال", req:"خبرة مخازن وجرد، بيعرف يشتغل على برامج مخزون بسيطة، دقيق ومنظم.", start:"فورًا"},
+ {title:"كاشيرة كافيه", type:"كاشير", workplace:"كافيه", area:"شارع شبرا", salary:"6,500 جنيه + تبس", salaryNum:6500, shift:"مسائي", hours:"من 4 العصر لـ 12 بالليل", gender:"women", genderLabel:"للبنات والسيدات", req:"سرعة ودقة في الحسابات، مظهر لائق وتعامل ودود مع الزبائن.", start:"خلال أسبوع"},
+ {title:"عامل دليفري بعجلة", type:"دليفري", workplace:"صيدلية (توصيل طلبات)", area:"الترعة البولاقية", salary:"6,000 جنيه + بدل توصيل لكل أوردر", salaryNum:6000, shift:"صباحي", hours:"من 9 الصبح لـ 5 العصر", gender:"men", genderLabel:"للشباب والرجال", req:"عجلة خاصة، حافظ شوارع الترعة والمناطق اللي حواليها، ملتزم بالمواعيد.", start:"فورًا"},
+ {title:"بائع أدوات منزلية", type:"بائع", workplace:"معرض أدوات منزلية", area:"المظلات", salary:"من 6,000 لـ 7,500 جنيه + عمولة", salaryNum:6000, shift:"صباحي", hours:"من 11 الصبح لـ 7 المغرب", gender:"any", genderLabel:"مناسب للجميع", req:"خبرة بيع بالتجزئة، قدرة على إقناع الزبون وشرح المنتجات، من غير خبرة؟ هنعلّمك لو عندك حماس.", start:"خلال أسبوع"},
+ {title:"مساعدة إدارية لسنتر", type:"سنتر دروس", workplace:"سنتر دروس ثانوي", area:"شبرا الخيمة", salary:"6,000 جنيه", salaryNum:6000, shift:"صباحي", hours:"من 9 الصبح لـ 4 العصر", gender:"women", genderLabel:"للبنات والسيدات", req:"إجادة كمبيوتر أساسية (وورد وإكسل)، تنظيم ملفات وحجوزات، دقة في المواعيد.", start:"أول الشهر الجاي"}
+];
+
+var state = {type:"", q:"", area:"", shift:"", gender:"", sort:"new"};
+
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function waLink(msg){return "https://wa.me/"+WA+"?text="+encodeURIComponent(msg)}
+
+var ICONS = {
+ pin:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>',
+ clock:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+ user:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg>',
+ cal:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>'
+};
+
+function renderChips(){
+  var html = '<button type="button" class="chip'+(state.type===""?" on":"")+'" data-type="">كل الشغل</button>';
+  TYPES.forEach(function(t){ html += '<button type="button" class="chip'+(state.type===t?" on":"")+'" data-type="'+esc(t)+'">'+esc(t)+'</button>'; });
+  document.getElementById("typeChips").innerHTML = html;
+  var chips = document.querySelectorAll("#typeChips .chip");
+  for(var i=0;i<chips.length;i++){ chips[i].addEventListener("click",function(){ state.type=this.getAttribute("data-type"); renderChips(); renderJobs(); }); }
+}
+
+function filtered(){
+  var list = JOBS.filter(function(j){
+    if(state.type && j.type!==state.type) return false;
+    if(state.area && j.area!==state.area) return false;
+    if(state.shift && j.shift!==state.shift) return false;
+    if(state.gender==="women" && !(j.gender==="women"||j.gender==="any")) return false;
+    if(state.gender==="men" && !(j.gender==="men"||j.gender==="any")) return false;
+    if(state.q){
+      var hay = j.title+" "+j.type+" "+j.workplace+" "+j.area+" "+j.req;
+      if(hay.indexOf(state.q)===-1) return false;
+    }
+    return true;
+  });
+  if(state.sort==="salary") list = list.slice().sort(function(a,b){return b.salaryNum-a.salaryNum});
+  return list;
+}
+
+function renderJobs(){
+  var list = filtered();
+  document.getElementById("count").textContent = list.length ? ("لقينا " + list.length + (list.length===1?" وظيفة":" وظائف") + " (تجريبية للعرض)") : "مفيش وظائف مطابقة";
+  var grid = document.getElementById("jobGrid");
+  if(!list.length){
+    grid.innerHTML = '<div class="empty"><h3>مفيش وظيفة مطابقة لاختياراتك دلوقتي</h3><p>جرّب توسّع البحث، أو سجّل في «عايز شغل» وهنبعتلك أول ما تيجي فرصة تناسبك.</p><button type="button" class="btn btn-teal" id="resetBtn">اعرض كل الوظائف</button></div>';
+    document.getElementById("resetBtn").addEventListener("click",resetFilters);
+    return;
+  }
+  grid.innerHTML = list.map(function(j){
+    var msg = "السلام عليكم، أنا مهتم بوظيفة «"+j.title+"» ("+j.workplace+" – "+j.area+") المعلنة على شغل شبرا، والمرتب المعلن "+j.salary+". ممكن تفاصيل التقديم؟";
+    return '<article class="job">'
+      + '<div class="job-top"><div><h3>'+esc(j.title)+'</h3><div class="workplace">'+esc(j.workplace)+'</div></div><span class="demo-tag">إعلان تجريبي</span></div>'
+      + '<div class="salary"><span class="lbl">المرتب الشهري</span><span class="val">'+esc(j.salary)+'</span></div>'
+      + '<div class="meta">'
+      +   '<div>'+ICONS.pin+'<span>المنطقة: <b>'+esc(j.area)+'</b></span></div>'
+      +   '<div>'+ICONS.clock+'<span>شيفت '+esc(j.shift)+'<br><b>'+esc(j.hours)+'</b></span></div>'
+      +   '<div>'+ICONS.user+'<span><b>'+esc(j.genderLabel)+'</b></span></div>'
+      +   '<div>'+ICONS.cal+'<span>بداية الشغل: <b>'+esc(j.start)+'</b></span></div>'
+      + '</div>'
+      + '<p class="req"><b>المطلوب:</b> '+esc(j.req)+'</p>'
+      + '<a class="btn btn-wa" target="_blank" rel="noopener" href="'+waLink(msg)+'">قدّم واتساب — من غير CV</a>'
+      + '</article>';
+  }).join("");
+}
+
+function resetFilters(){
+  state = {type:"",q:"",area:"",shift:"",gender:"",sort:"new"};
+  document.getElementById("q").value=""; document.getElementById("fArea").value="";
+  document.getElementById("fShift").value=""; document.getElementById("fGender").value="";
+  document.getElementById("sort").value="new";
+  renderChips(); renderJobs();
+}
+
+function fillSelect(id, items, firstLabel){
+  var el = document.getElementById(id);
+  var html = firstLabel ? '<option value="">'+esc(firstLabel)+'</option>' : "";
+  items.forEach(function(x){ html += '<option value="'+esc(x)+'">'+esc(x)+'</option>'; });
+  el.innerHTML = html;
+}
+
+/* Seeker form */
+function seekerSubmit(e){
+  e.preventDefault();
+  var name=document.getElementById("sName").value.trim(),
+      age=document.getElementById("sAge").value.trim(),
+      area=document.getElementById("sArea").value,
+      job=document.getElementById("sJob").value,
+      shift=document.getElementById("sShift").value,
+      exp=document.getElementById("sExp").value.trim(),
+      err=document.getElementById("seekerErr");
+  var missing=[];
+  if(!name) missing.push("الاسم");
+  if(!age || +age<16 || +age>70) missing.push("سن صحيح (من 16 لـ 70)");
+  if(!area) missing.push("المنطقة");
+  if(!job) missing.push("نوع الشغل اللي عايزه");
+  if(missing.length){ err.textContent="من فضلك كمّل: "+missing.join("، ")+"."; err.classList.add("show"); err.scrollIntoView({behavior:"smooth",block:"center"}); return; }
+  err.classList.remove("show");
+  var msg="السلام عليكم، أنا بدوّر على شغل عن طريق «شغل شبرا»:\n"
+    +"الاسم: "+name+"\nالسن: "+age+"\nساكن في: "+area+"\nعايز أشتغل: "+job+"\nالشيفت المناسب: "+shift
+    +(exp?("\nخبرتي: "+exp):"\nخبرتي: من غير خبرة سابقة")
+    +"\nلو فيه فرصة مناسبة ابعتولي التفاصيل بالمرتب، شكرًا.";
+  window.open(waLink(msg),"_blank");
+}
+
+/* Employer form */
+function empSubmit(e){
+  e.preventDefault();
+  var biz=document.getElementById("eBiz").value.trim(),
+      job=document.getElementById("eJob").value.trim(),
+      area=document.getElementById("eArea").value,
+      salary=document.getElementById("eSalary").value.trim(),
+      shift=document.getElementById("eShift").value.trim(),
+      req=document.getElementById("eReq").value.trim(),
+      start=document.getElementById("eStart").value,
+      err=document.getElementById("empErr");
+  var missing=[];
+  if(!biz) missing.push("اسم المحل / النشاط");
+  if(!job) missing.push("الوظيفة المطلوبة");
+  if(!area) missing.push("المنطقة");
+  if(!salary) missing.push("المرتب — وده شرط النشر عندنا، مفيش إعلان من غير مرتب واضح");
+  if(!shift) missing.push("ساعات / شيفت الشغل");
+  if(missing.length){ err.textContent="من فضلك كمّل: "+missing.join("، ")+"."; err.classList.add("show"); err.scrollIntoView({behavior:"smooth",block:"center"}); return; }
+  err.classList.remove("show");
+  var msg="السلام عليكم، عايز أنشر وظيفة على «شغل شبرا»:\n"
+    +"النشاط: "+biz+"\nالوظيفة: "+job+"\nالمنطقة: "+area+"\nالمرتب الشهري: "+salary+"\nساعات الشغل: "+shift
+    +(req?("\nالشروط والخبرة: "+req):"")
+    +"\nبداية الشغل: "+start
+    +"\nعارف إن أول إعلان مجانًا، وإن المرتب لازم يظهر في الإعلان.";
+  window.open(waLink(msg),"_blank");
+}
+
+/* Init */
+fillSelect("fArea",AREAS,"كل مناطق شبرا");
+fillSelect("sArea",AREAS,"اختار منطقتك");
+fillSelect("eArea",AREAS,"اختار المنطقة");
+fillSelect("sJob",TYPES.concat(["أي شغل مناسب"]),"اختار نوع الشغل");
+renderChips(); renderJobs();
+
+document.getElementById("q").addEventListener("input",function(){state.q=this.value.trim();renderJobs();});
+document.getElementById("fArea").addEventListener("change",function(){state.area=this.value;renderJobs();});
+document.getElementById("fShift").addEventListener("change",function(){state.shift=this.value;renderJobs();});
+document.getElementById("fGender").addEventListener("change",function(){state.gender=this.value;renderJobs();});
+document.getElementById("sort").addEventListener("change",function(){state.sort=this.value;renderJobs();});
+document.getElementById("seekerForm").addEventListener("submit",seekerSubmit);
+document.getElementById("empForm").addEventListener("submit",empSubmit);
+
+var burger=document.getElementById("burger"), drawer=document.getElementById("drawer");
+burger.addEventListener("click",function(){
+  var open=drawer.classList.toggle("open");
+  burger.setAttribute("aria-expanded",open?"true":"false");
+});
+drawer.addEventListener("click",function(e){ if(e.target.tagName==="A"){ drawer.classList.remove("open"); burger.setAttribute("aria-expanded","false"); } });
+</script>
+</body>
+</html>
